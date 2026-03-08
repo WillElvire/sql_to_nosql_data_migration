@@ -1,0 +1,17 @@
+{
+  "name": "sql-to-nosql-migration-checkpoint",
+  "version": "1.0.0",
+  "description": "Checkpoint: SQL to NoSQL migration (DLoader) and Mongoose exercises",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node app.js"
+  },
+  "keywords": ["mongoose", "mongodb", "checkpoint"],
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "mongodb": "^6.3.0",
+    "mongoose": "^8.0.0"
+  }
+}
